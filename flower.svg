@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50">
+<defs><path id="leaf" d="M25 22C21 17 15.5 12 19 3.8L25 7.2 31 3.8C34.5 12 29 17 25 22Z"/></defs>
+<g fill="#fff4e9"><use href="#leaf"/><use href="#leaf" transform="rotate(72 25 25)"/><use href="#leaf" transform="rotate(144 25 25)"/><use href="#leaf" transform="rotate(216 25 25)"/><use href="#leaf" transform="rotate(288 25 25)"/><circle cx="25" cy="25" r="2.1"/></g></svg>

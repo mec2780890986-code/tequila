@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tequila — A character in motion</title>
+  <meta name="description" content="A 3D character study in thirty versions. Watch Tequila in three short films, trace his rig and study the hands behind a toast.">
+  <meta name="theme-color" content="#24191f">
+  <link rel="icon" href="flower.svg">
+  <link rel="preload" href="frames/spring.jpg" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="archive.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M5 3.8Q5 1.9 6.7 2.9L21 11.1Q22.6 12 21 12.9L6.7 21.1Q5 22.1 5 20.2Z"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4h5v16H5zM14 4h5v16h-5z"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+ <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+ <symbol id="zoom" viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M4 14v6h6"/></symbol>
+</svg>
+<a class="skip" href="#archive">Skip to the version archive</a>
+<main>
+  <section id="films" class="hero" aria-labelledby="title" data-scene="0">
+    <div class="covers">
+      <img class="cover active" src="frames/spring.jpg" alt="Tequila glancing back under the cherry blossoms, sunlight on his sunglasses." fetchpriority="high">
+      <img class="cover" hidden src="frames/summer.jpg" alt="Tequila winking and waving at the beach." aria-hidden="true" loading="lazy">
+      <img class="cover" hidden src="frames/dusk.jpg" alt="Tequila holding out his glass at sunset." aria-hidden="true" loading="lazy">
+    </div>
+    <header>
+      <a class="brand" href="#films" aria-label="Pearl, back to the films"><img src="flower.svg" alt="" width="35" height="35">Pearl</a>
+      <nav id="nav" aria-label="Sections">
+        <a href="#films">Films</a><a href="#archive">Evolution</a><a href="#hands">Hand study</a><a href="#vision">Vision</a>
+        <button class="credits-link">Credits <svg class="ne"><use href="#arrow"/></svg></button>
+      </nav>
+      <button id="menu" aria-expanded="false" aria-controls="nav">Menu <span></span></button>
+    </header>
+    <div class="intro">
+      <div class="kicker"><i></i> A 3D character study</div>
+      <h1 id="title">Tequila</h1>
+      <p>One character in thirty versions.</p>
+      <button class="watch"><svg><use href="#play"/></svg>Play showreel <span>00:24</span></button>
+    </div>
+    <div class="shotstrip">
+      <div class="previews" role="group" aria-label="Choose the opening film">
+        <button aria-pressed="true" aria-label="Start with Cherry blossoms"><img src="frames/spring-sm.jpg" alt=""></button>
+        <button aria-pressed="false" aria-label="Start with A day at the beach"><img src="frames/summer-sm.jpg" alt=""></button>
+        <button aria-pressed="false" aria-label="Start with A toast at dusk"><img src="frames/dusk-sm.jpg" alt=""></button>
+      </div>
+      <div class="shotname" aria-live="polite"><span class="micro" id="shotno">01 / 03</span><span id="shot">Cherry blossoms</span></div>
+    </div>
+    <a class="discover" href="#archive">From Tripo to V30 <svg class="down"><use href="#arrow"/></svg></a>
+  </section>
+
+  <section id="archive" class="section light" aria-labelledby="archive-title">
+    <div class="eyebrow micro"><span>01</span> Production archive</div>
+    <div class="sectionhead">
+      <h2 id="archive-title">From Tripo <em>to Tequila</em></h2>
+      <p>We kept the little tuft on top. We split the thick locks into finer strands and added soft fur along the edges of his ears. Turn him around to see how the layers overlap.</p>
+    </div>
+    <div class="pair heads" role="group" aria-label="Two stages of the head study at the same camera angle">
+      <button data-head="tripo"><img src="portraits/tripo-three.webp" alt="Original Tripo head, three-quarter view." loading="lazy" width="1344" height="1500"><span class="tag">Tripo original</span><svg><use href="#zoom"/></svg></button>
+      <button data-head="studio"><img src="portraits/studio-three.webp" alt="Refined head study, three-quarter view." loading="lazy" width="1344" height="1500"><span class="tag">Refined head</span><svg><use href="#zoom"/></svg></button>
+    </div>
+    <div class="anglebar">
+      <div class="angles" role="group" aria-label="Compare both heads from the same angle">
+        <button data-angle="front" aria-pressed="false">Front</button>
+        <button data-angle="three" aria-pressed="true" aria-label="Three-quarter view">¾ view</button>
+        <button data-angle="side" aria-pressed="false">Profile</button>
+        <button data-angle="rear" aria-pressed="false" aria-label="Rear three-quarter view">Rear ¾</button>
+        <button data-angle="back" aria-pressed="false">Back</button>
+      </div>
+      <p class="angle-tip">Select either portrait for a closer look</p>
+    </div>
+    <div class="chapter" id="rig">
+      <h3>Thirty versions in motion</h3>
+      <p>The first test was a single stride. Could he swing his arms without catching his sleeves? By V11, we were fitting the new head under the hood.</p>
+    </div>
+    <details class="notebook">
+      <summary><span class="micro">V01–10</span> Early rig notes <svg class="down"><use href="#arrow"/></svg></summary>
+      <ol id="early"></ol>
+    </details>
+    <div class="start-label"><span class="micro">V11–30</span> Rig tests and films</div>
+    <div class="workbench">
+      <button class="stage" id="enlarge" aria-label="View full archive image">
+        <img id="still" src="archive/v11.jpg" alt="The new head in the V11 rig viewer" loading="lazy">
+        <span class="expand"><svg><use href="#zoom"/></svg></span>
+      </button>
+      <div class="notes">
+        <div class="readout"><div class="version">11</div><div class="micro" id="phase">Rig details</div></div>
+        <div class="caption" aria-live="polite" aria-atomic="true">
+          <h3 id="note-title">A face for the camera</h3><p id="note-text"></p><small id="source"></small>
+        </div>
+        <div class="paging">
+          <button class="round prev" aria-label="Previous version"><svg class="left"><use href="#arrow"/></svg></button>
+          <button class="round follow" aria-label="Play versions" title="Play versions"><svg><use href="#play"/></svg></button>
+          <button class="round next" aria-label="Next version"><svg><use href="#arrow"/></svg></button>
+          <button class="jump">Jump to 30 <svg><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="rail">
+      <div class="scrub"><span class="micro">11</span><input id="timeline" type="range" min="11" max="30" step="1" value="11" aria-label="Select version"><span class="micro" id="count">30</span></div>
+      <div id="strip" role="group" aria-label="Versions"></div>
+      <div class="legend"><span>Original review frames and film stills</span><span>Drag the playhead or select a frame</span></div>
+    </div>
+    <div class="portraits">
+      <div class="pair">
+        <button data-sheet="face26"><img src="frames/face26.jpg" alt="The early version of the turn, eyes still partly closed." loading="lazy"><span class="tag">V26</span><svg><use href="#zoom"/></svg></button>
+        <button data-sheet="face30"><img src="frames/face30.jpg" alt="The later turn, with a steadier gaze and a small smile." loading="lazy"><span class="tag">V30</span><svg><use href="#zoom"/></svg></button>
+      </div>
+      <div class="expression">
+        <h3>The same glance, four versions later</h3>
+        <p>Same camera, frame 485. The later rig gives us 66 shapes for the head alone. We can let his gaze settle before the smile reaches his eyes, right down to which corner of his mouth lifts first.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="hands" class="section dark" aria-labelledby="hand-title">
+    <div class="eyebrow micro"><span>02</span> Hand study</div>
+    <div class="sectionhead">
+      <h2 id="hand-title">Take away <em>the glass.</em></h2>
+      <p>The old grip looked convincing until we hid the glass. The skin between thumb and index finger was doing too much of the work.</p>
+    </div>
+    <div class="handgrid">
+      <div>
+        <div class="compare" data-view="1">
+          <div class="shell version30"><img loading="lazy" src="frames/grasp.jpg" alt="Version 30 grip with a rounded thumb web, looking into the hand"></div>
+          <div class="shell version29"><img loading="lazy" src="frames/grasp.jpg" alt="Version 29 grip at the same instant, with a flatter thumb web"></div>
+          <span class="tag old">V29</span><span class="tag new">V30</span>
+          <div class="handle" aria-hidden="true"><span>‹&ensp;›</span></div>
+          <input type="range" min="0" max="100" value="47" aria-label="Reveal version 29 on the left, version 30 on the right" id="reveal">
+        </div>
+        <div class="views" role="group" aria-label="Hand angle">
+          <button aria-pressed="false">Palm</button><button aria-pressed="true">Thumb web</button><button aria-pressed="false">Fingers</button>
+        </div>
+      </div>
+      <div class="detail">
+        <img class="toast" loading="lazy" src="frames/touch.jpg" alt="As the two glasses meet, Tequila's fingers leave room for the second glass.">
+        <h3>A grip that fits</h3>
+        <p>We moved the base of the thumb inward and lengthened the little and ring fingers. They now curl under the curve of the glass. As the second glass approaches, the index and middle fingers ease out of its way.</p>
+        <p>In an early check, the right hand cut through the glass in 3 of 28 sampled frames. After the revision, we checked 456 frames and 456 half-frame samples from Unreal Engine. We found no intersections in those samples.</p>
+        <button class="gesture"><svg><use href="#play"/></svg>Watch all 12 poses <span class="micro">00:33</span></button>
+      </div>
+    </div>
+    <div class="studies">
+      <button data-sheet="rig"><span><img loading="lazy" src="frames/rig.jpg" alt="Individual bones in the five fingers"></span>Five finger chains <svg><use href="#zoom"/></svg></button>
+      <button data-sheet="skin"><span><img loading="lazy" src="frames/skin.jpg" alt="Close study of the fingertips"></span>Nails &amp; skin folds <svg><use href="#zoom"/></svg></button>
+      <button data-sheet="contact"><span><img loading="lazy" src="frames/contact.jpg" alt="Finger contact against a glass"></span>Surface contact <svg><use href="#zoom"/></svg></button>
+    </div>
+  </section>
+  <section id="vision" class="light" aria-labelledby="vision-title">
+    <div class="visionpic"><img src="frames/walk.jpg" alt="Tequila walking away down a path lined with cherry trees." loading="lazy"></div>
+    <div class="wish">
+      <div class="eyebrow micro"><span>03</span> The next experiment</div>
+      <h2 id="vision-title">What if you <br><em>move first?</em></h2>
+      <p>Right now, if you change the path of the glass, we have to work out the contact all over again. There’s a harder question, too. Did you mean to clink glasses, or were you just raising yours from across the room?</p>
+      <p>We want to test whether GPT-Ada can read that small difference and direct the rig in response. Tequila might lean forward to meet your glass, or stay where he is and return the toast with a smile.</p>
+      <blockquote>“I want anyone who loves an anime character to be able to bring them to life as a digital person who feels as real as someone sitting across from you.”</blockquote>
+    </div>
+  </section>
+</main>
+<footer><a href="#films" class="brand"><img alt="" src="flower.svg" width="30" height="30">Pearl</a><button class="credits-link">Credits &amp; sources <svg class="ne"><use href="#arrow"/></svg></button><a href="#films">Back to top <svg class="up"><use href="#arrow"/></svg></a></footer>
+<dialog id="viewer" aria-labelledby="viewer-title">
+ <div class="viewerbar"><span id="viewer-title"></span><button class="close" aria-label="Close viewer"><svg><use href="#cross"/></svg></button></div>
+ <div id="media"><img id="full" src="archive/v11.jpg" alt="" hidden><video controls playsinline preload="none" id="movie" hidden></video></div>
+ <div class="switch" aria-label="Select film" role="group"><button>Cherry blossoms</button><button>A day at the beach</button><button>A toast at dusk</button></div>
+ <p id="mediaError" hidden>This file couldn’t be opened. <a href="">Open the media directly</a>.</p>
+</dialog>
+<dialog id="credits" aria-labelledby="credit-title">
+ <div class="viewerbar"><span class="micro">Pearl / Tequila</span><button class="close" aria-label="Close credits"><svg><use href="#cross"/></svg></button></div>
+ <article>
+ <h2 id="credit-title">Credits <em>&amp; sources</em></h2>
+ <p>Tequila is a fan study of the character from <i>Arknights</i>. Character design and related rights belong to their respective owners. The films are renders of authored performances in Unreal Engine 5.9. The proposed GPT-Ada interaction is a future experiment.</p>
+ <p>The opening portraits compare renders of the original Tripo FBX and a later head study using the same camera and lighting. Early full-body tests used head, hair and ear meshes from <a href="https://mozi0322.wixsite.com/settxdy/post/set%E5%BC%8F%E6%A8%A1%E5%9E%8B%E4%BD%BF%E7%94%A8%E8%A7%84%E7%BA%A6%EF%BC%88%E9%80%9A%E7%94%A8%EF%BC%89">SET’s Tequila model</a>. The early finger rig also drew on that model. V11 replaced the head, hair and ears. V30 revised the palm and finger joints.</p>
+ <h3>Reading the archive</h3>
+ <p>The head studies and the full-body rig were developed separately. The first walk test was unnumbered and is listed here as V01. V01–10 are documented in notes. The images start at V11, with some original review labels in Chinese.</p>
+ <details class="notebook model-notes"><summary>Earlier model studies <span class="micro">01–22</span><svg class="down"><use href="#arrow"/></svg></summary>
+ <p>This series has its own numbering and ends where the game rig begins.</p><ol id="model-history"></ol></details>
+ <h3>Performance</h3>
+ <p>Selected, retimed and retargeted motion from Ian Mason’s <a href="https://www.ianxmason.com/100style/">100STYLE dataset</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), with pose, contact and clothing adjustments. Other motion includes <a href="https://mocap.cs.cmu.edu/">Carnegie Mellon Graphics Lab</a> recordings. The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.</p>
+ <p>Expression studies used <a href="https://cgworld.jp/feature/202012-ffvll-02.html">CGWORLD’s expression sheet</a> and <a href="https://www.deviantart.com/whitemagesunny/art/FF7-Remake-Cloud-Strife-for-Blender-3-4-1051309576">WhiteMageSunny’s Cloud conversion</a> as references. Facial animation uses edited samples from <a href="https://github.com/alexdjulin/LiveLinkFace-CSV-Retarget-For-Motionbuilder">Alexandre Donciu-Julin</a> (<a href="credits/LiveLinkFace-MIT.txt">MIT</a>) and <a href="https://github.com/think-biq/LLV">LLV</a> (<a href="credits/LLV-BSD.txt">BSD</a>).</p>
+ <h3>Hand geometry</h3>
+ <p>Adapted from <a href="https://www.artec3d.com/3d-models/hand">Hand by Artec Group, Inc.</a> under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. The scan was aligned, retopologized and resculpted for the rig.</p>
+ <h3>Typography</h3>
+ <p><a href="fonts/newsreader-OFL.txt">Newsreader</a>, <a href="fonts/dmsans-OFL.txt">DM Sans</a> and <a href="fonts/ibmplexmono-OFL.txt">IBM Plex Mono</a> are distributed under the SIL Open Font License.</p>
+ </article>
+</dialog>
+</body>
+</html>
